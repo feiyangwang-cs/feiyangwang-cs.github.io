@@ -340,13 +340,16 @@ img { max-width: 100%; }
 }
 
 /* Demo slot: a <video> or <img> at its own aspect ratio, or a 16:10 placeholder */
-.project-media > * {
+.project-media > *,
+.project-media img,
+.project-media video {
   display: block;
   width: 100%;
   height: auto;
   border-radius: 6px;
   background: #f9fafb;
 }
+.project-media img { border: 1px solid var(--border); }
 
 .media-placeholder {
   display: flex !important;
