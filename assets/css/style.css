@@ -339,18 +339,18 @@ img { max-width: 100%; }
   align-items: start;
 }
 
-/* Demo slot: holds a placeholder now, later a <video> or <img> */
+/* Demo slot: a <video> or <img> at its own aspect ratio, or a 16:10 placeholder */
 .project-media > * {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 10;
+  height: auto;
   border-radius: 6px;
-  object-fit: cover;
   background: #f9fafb;
 }
 
 .media-placeholder {
   display: flex !important;
+  aspect-ratio: 16 / 10;
   flex-direction: column;
   align-items: center;
   justify-content: center;
@@ -360,6 +360,9 @@ img { max-width: 100%; }
   font-size: 0.78rem;
 }
 .media-placeholder i { font-size: 1.3rem; }
+
+.project-title a { color: inherit; }
+.project-title a:hover { color: var(--link-hover); }
 
 .project-title {
   margin: 0 0 4px;
@@ -389,6 +392,7 @@ img { max-width: 100%; }
   color: var(--text-soft);
 }
 .project-meta a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.project-meta b { font-weight: 600; color: var(--text-muted); }
 
 .project-desc {
   margin: 0;

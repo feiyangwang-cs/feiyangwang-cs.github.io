@@ -146,19 +146,22 @@
 
         <article class="project" id="proj-quadruped">
           <div class="project-media">
-            <div class="media-placeholder"><i class="fa-solid fa-film" aria-hidden="true"></i><span>Demo coming soon</span></div>
+            <video src="assets/demos/human2dog-teaser.mp4" autoplay muted loop playsinline aria-label="Left: a human pushes a table. Right: the B2-Z1 quadruped manipulator repeats the interaction."></video>
           </div>
           <div class="project-body">
-            <h4 class="project-title">Human-to-Quadruped Motion Retargeting for Loco-Manipulation</h4>
-            <p class="project-meta">CS 6758, Cornell University · Fall 2026 · team of 3</p>
+            <h4 class="project-title"><a href="https://kaifeng-jia.github.io/human2dog-c7b4531d/">Human2Dog Retarget: Interaction Preserving Loco-Manipulation from Humans to Quadruped Manipulators</a></h4>
+            <p class="project-meta"><a href="https://kaifeng-jia.github.io/">Kaifeng Jia</a>, <b>Feiyang Wang</b>, Yucheng Fang · CS 6758, Cornell University · Fall 2026</p>
             <p class="project-desc">
-              We retarget human–object interaction demonstrations to four arm-equipped quadrupeds while preserving
-              contacts, and time the quadruped's gait to the human's walking so locomotion stays in sync with
-              manipulation. I built the RL pipeline that turns retargeted motions into control policies in physics
-              simulation; on table pulling, the policy succeeded in 253 of 256 trials.
+              We retarget human–object interactions from the OMOMO dataset to four quadruped manipulators
+              (B2-Z1, Go2-ARX5, Go2-PiPER, Spot-Arm), keeping where and when the gripper touches the object and how
+              the object moves. Each frame is solved by a trust-region SQP with ranked terms, and a lateral-sequence
+              gait timed to the person's walking turns sliding feet into steps. I built the RL framework in Isaac Lab
+              that trains a whole-body tracking policy for each retargeted clip; a policy that grasps a table edge and
+              pulls it back completes 253 of 256 evaluation runs.
             </p>
             <div class="project-links">
-              <!-- <a href="#">[Demo]</a> <a href="#">[Report]</a> <a href="#">[Code]</a> -->
+              <a href="https://kaifeng-jia.github.io/human2dog-c7b4531d/">[Project Page]</a>
+              <!-- <a href="#">[Paper]</a> <a href="#">[Code]</a> -->
             </div>
           </div>
         </article>
