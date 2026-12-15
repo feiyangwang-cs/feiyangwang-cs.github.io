@@ -314,7 +314,98 @@ img { max-width: 100%; }
   text-underline-offset: 2px;
 }
 
-/* ---------- Experience timeline ---------- */
+/* ---------- Projects ---------- */
+
+.subsection-title {
+  margin: 22px 0 14px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-soft);
+}
+.section-title + .subsection-title { margin-top: 0; }
+
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.project {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+/* Demo slot: holds a placeholder now, later a <video> or <img> */
+.project-media > * {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 6px;
+  object-fit: cover;
+  background: #f9fafb;
+}
+
+.media-placeholder {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px dashed #d1d5db;
+  color: var(--text-faint);
+  font-size: 0.78rem;
+}
+.media-placeholder i { font-size: 1.3rem; }
+
+.project-title {
+  margin: 0 0 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--heading);
+}
+
+.tag {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 0 7px;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: var(--link);
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.6;
+  vertical-align: 2px;
+}
+
+.project-meta {
+  margin: 0 0 6px;
+  font-size: 0.8rem;
+  color: var(--text-soft);
+}
+.project-meta a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+.project-desc {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.project-links {
+  margin-top: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+.project-links:empty,
+.project-links:not(:has(a)) { display: none; }
+
+/* ---------- Timeline (Education) ---------- */
 
 .timeline {
   display: flex;
@@ -550,6 +641,12 @@ img { max-width: 100%; }
     box-shadow: 0 0 0 3px rgba(87, 148, 227, 0.25);
     transform: scale(1.1);
   }
+
+  .project {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .project-media { max-width: 420px; }
 
   .two-col {
     grid-template-columns: 1fr;
