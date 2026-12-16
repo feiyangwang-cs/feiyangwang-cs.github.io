@@ -332,10 +332,11 @@ img { max-width: 100%; }
   gap: 26px;
 }
 
+/* Demo column: 300px on a full-width page, narrowing to 220px as the main column gets tight */
 .project {
   display: grid;
-  grid-template-columns: 220px 1fr;
-  gap: 22px;
+  grid-template-columns: clamp(220px, 37.5%, 300px) 1fr;
+  gap: 24px;
   align-items: start;
 }
 
