@@ -160,20 +160,22 @@
 
         <article class="project" id="proj-crop">
           <div class="project-media">
-            <div class="media-placeholder"><i class="fa-solid fa-film" aria-hidden="true"></i><span>Demo coming soon</span></div>
+            <a href="https://feiyangwang-cs.github.io/ripeness-in-the-rain/"><video src="assets/demos/ripeness-in-the-rain.mp4" autoplay muted loop playsinline aria-label="The simulated robot's camera view along a tomato row as rain sets in. Rings mark the tomatoes it has found, colored by its current ripeness estimate."></video></a>
           </div>
           <div class="project-body">
-            <h4 class="project-title">Information-Driven Active Perception for Crop Grading in Rain</h4>
+            <h4 class="project-title"><a href="https://feiyangwang-cs.github.io/ripeness-in-the-rain/">Ripeness in the Rain: Active Color Grading of Field Tomatoes with Information-Driven Speed and Pose Planning</a></h4>
             <p class="project-meta">ECE 5240, Cornell University · Fall 2026 · individual</p>
             <p class="project-desc">
-              I simulated how rain, soil moisture, and wheel slip degrade a field robot's motion and stereo color
-              sensing. A per-fruit EKF that models temporally correlated noise keeps the calibration error of grade
-              posteriors near 1%, against up to 6.8% for a filter that assumes independent noise. A receding-horizon
-              planner that jointly sets travel speed and camera height cuts log loss by 4–8% at matched time in three
-              rain scenarios.
+              A simulated field robot grades tomatoes into six USDA color grades in the rain. I modeled how rain,
+              soil moisture, and wheel slip degrade its motion and its stereo color sensing. A per-fruit EKF that
+              models temporally correlated noise keeps the calibration error of the grade probabilities near 1%,
+              against up to 6.8% for a filter that assumes independent noise. A receding-horizon planner that jointly
+              sets travel speed and camera height cuts log loss by 4–8% at matched time in three rain scenarios.
             </p>
             <div class="project-links">
-              <!-- <a href="#">[Demo]</a> <a href="#">[Report]</a> <a href="#">[Code]</a> -->
+              <a href="https://feiyangwang-cs.github.io/ripeness-in-the-rain/">[Project Page]</a>
+              <a href="https://feiyangwang-cs.github.io/ripeness-in-the-rain/docs/report.pdf">[Report]</a>
+              <a href="https://feiyangwang-cs.github.io/ripeness-in-the-rain/docs/slides.pdf">[Slides]</a>
             </div>
           </div>
         </article>
