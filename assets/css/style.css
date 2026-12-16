@@ -350,7 +350,13 @@ img { max-width: 100%; }
   border-radius: 6px;
   background: #f9fafb;
 }
-.project-media img { border: 1px solid var(--border); }
+/* An image is never enlarged past its own pixels: a small one stays sharp, centered in the column */
+.project-media img {
+  width: auto;
+  max-width: 100%;
+  margin-inline: auto;
+  border: 1px solid var(--border);
+}
 
 .media-placeholder {
   display: flex !important;
@@ -655,6 +661,7 @@ img { max-width: 100%; }
     gap: 12px;
   }
   .project-media { max-width: 420px; }
+  .project-media img { margin-inline: 0; }
 
   .two-col {
     grid-template-columns: 1fr;
